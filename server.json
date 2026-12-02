@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.optimhireconcierge/executive-concierge",
+  "title": "OptimHire Executive Concierge",
+  "description": "Find live, verified jobs at your level and the people likely involved in hiring for them.",
+  "version": "1.0.0",
+  "websiteUrl": "https://optimhireconcierge.com/claude",
+  "repository": {
+    "url": "https://github.com/MustafaKamal697/executive-concierge",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://optimhireconcierge.com/mcp"
+    }
+  ]
+}

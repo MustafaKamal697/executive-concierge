@@ -4,6 +4,8 @@
 
 <p align="center">Live jobs at your level, and the people who decide on them.</p>
 
+<p align="center"><a href="https://glama.ai/mcp/connectors/com.optimhireconcierge/executive-concierge"><img src="https://glama.ai/mcp/connectors/com.optimhireconcierge/executive-concierge/badges/score.svg" alt="OptimHire Executive Concierge MCP connector on Glama"></a></p>
+
 <p align="center">
   <a href="https://optimhireconcierge.com">Website</a> ·
   <a href="https://optimhireconcierge.com/claude">Claude connector</a> ·
@@ -153,6 +155,7 @@ Details: [Privacy Policy](https://optimhireconcierge.com/privacy) · [Terms of U
 
 | Item | Value |
 | --- | --- |
+| Registry name | `com.optimhireconcierge/executive-concierge` ([official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=optimhireconcierge)) |
 | Server URL | `https://optimhireconcierge.com/mcp` |
 | Transport | Streamable HTTP, JSON responses |
 | Sign-in | OAuth 2.1, authorization code with PKCE, dynamic client registration |
